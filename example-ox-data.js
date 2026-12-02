@@ -25387,6 +25387,14 @@ window.EXAMPLE_OX_BANKS = [
       {
         "id": 8,
         "title": "Argument licensing / Raising"
+      },
+      {
+        "id": 9,
+        "title": "Suggestions / Subjunctive"
+      },
+      {
+        "id": 10,
+        "title": "Finite and nonfinite verb forms"
       }
     ],
     "questions": [
@@ -26321,6 +26329,98 @@ window.EXAMPLE_OX_BANKS = [
         "originPage": "https://namkicheol.github.io/linguistics/example-judgment-ox.html",
         "level": "essence",
         "representative": false
+      },
+      {
+        "id": "EX-2002_S06-1",
+        "unit": 9,
+        "src": "2002 S06",
+        "cat": "Verb complement",
+        "text": "She suggested that Leo speak to a second witness.",
+        "ans": true,
+        "context": "제안의 내용을 나타내는 suggest를 사용한 표준 문장으로 판단한다.",
+        "why": "제안의 내용은 that절로 나타낼 수 있고, 이때 동사원형 speak가 쓰인다.",
+        "source": "The Teacher’s Grammar of English · Complements",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2002_S06",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2002_S06",
+          "relatedExam": {
+            "label": "2002 S06 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2002_S06"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2002_S06-2",
+        "unit": 9,
+        "src": "2002 S06",
+        "cat": "Verb complement",
+        "text": "She suggested Leo to speak to a second witness.",
+        "ans": false,
+        "context": "제안의 내용을 나타내는 suggest를 사용한 표준 문장으로 판단한다.",
+        "why": "이 의미의 suggest는 사람 목적어와 to부정사를 이런 식으로 결합하지 않는다.",
+        "source": "The Teacher’s Grammar of English · Complements",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2002_S06",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2002_S06",
+          "relatedExam": {
+            "label": "2002 S06 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2002_S06"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2006_N02-1",
+        "unit": 10,
+        "src": "2006 N02",
+        "cat": "Verb forms",
+        "text": "The exhibit shows how the flags were arranged around the stage.",
+        "ans": true,
+        "context": "하나의 완전한 서술문으로 읽는다.",
+        "why": "배치된 대상인 flags를 주어로 한 수동태이므로 were arranged가 맞는다.",
+        "source": "The Teacher’s Grammar of English · Verb forms and the passive",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2006_N02",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2006_N02",
+          "relatedExam": {
+            "label": "2006 N02 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2006_N02"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2006_N02-2",
+        "unit": 10,
+        "src": "2006 N02",
+        "cat": "Verb forms",
+        "text": "The guide's story concerns a visitor arrived at the old station yesterday.",
+        "ans": false,
+        "context": "하나의 완전한 서술문으로 읽는다.",
+        "why": "concerns가 주절의 동사다. visitor를 주어로 하는 arrived를 그대로 덧붙일 수 없으므로 who arrived나 arriving 등으로 고친다.",
+        "source": "The Teacher’s Grammar of English · Verb forms and the passive",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2006_N02",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2006_N02",
+          "relatedExam": {
+            "label": "2006 N02 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2006_N02"
+          }
+        },
+        "level": "exam",
+        "representative": false
       }
     ]
   },
@@ -26344,6 +26444,26 @@ window.EXAMPLE_OX_BANKS = [
       {
         "id": 4,
         "title": "Raising chain / Reflexive"
+      },
+      {
+        "id": 5,
+        "title": "Pronouns and coreference"
+      },
+      {
+        "id": 6,
+        "title": "Tough constructions"
+      },
+      {
+        "id": 7,
+        "title": "Embedded questions"
+      },
+      {
+        "id": 8,
+        "title": "NP complements and adjuncts"
+      },
+      {
+        "id": 9,
+        "title": "Coordination and constituents"
       }
     ],
     "questions": [
@@ -26709,6 +26829,282 @@ window.EXAMPLE_OX_BANKS = [
         },
         "originPage": "https://namkicheol.github.io/linguistics/advanced-syntax-grammaticality-ox.html",
         "level": "essence",
+        "representative": false
+      },
+      {
+        "id": "EX-2005_N11-1",
+        "unit": 5,
+        "src": "2005 N11",
+        "cat": "Pronoun reference",
+        "text": "When she entered the room, the doctor looked at the chart.",
+        "ans": true,
+        "context": "she와 the doctor는 같은 사람을 가리키는 것으로 판단한다.",
+        "why": "앞에 놓인 when절의 대명사는 뒤 주절의 명사구를 가리킬 수 있다.",
+        "source": "Transformational Grammar: A First Course · C-command",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2005_N11",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2005_N11",
+          "relatedExam": {
+            "label": "2005 N11 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2005_N11"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2005_N11-2",
+        "unit": 5,
+        "src": "2005 N11",
+        "cat": "Pronoun reference",
+        "text": "She entered the room, and then the doctor looked at the chart.",
+        "ans": false,
+        "context": "she와 the doctor는 같은 사람을 가리키는 것으로 판단한다.",
+        "why": "두 절을 이 순서로 연결한 예에서는 지정한 동일인 해석을 얻지 못한다. 서로 다른 사람을 가리키는 독해는 가능하다.",
+        "source": "Transformational Grammar: A First Course · C-command",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2005_N11",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2005_N11",
+          "relatedExam": {
+            "label": "2005 N11 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2005_N11"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2005_N16-1",
+        "unit": 6,
+        "src": "2005 N16",
+        "cat": "Tough constructions",
+        "text": "The passage is tough to read aloud.",
+        "ans": true,
+        "context": "the passage는 읽는 사람이 아니라 read의 대상이다.",
+        "why": "tough는 주어가 부정사의 목적어로 해석되는 구문을 허용한다.",
+        "source": "Transformational Grammar: A First Course · Tough Movement",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2005_N16",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2005_N16",
+          "relatedExam": {
+            "label": "2005 N16 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2005_N16"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2005_N16-2",
+        "unit": 6,
+        "src": "2005 N16",
+        "cat": "Tough constructions",
+        "text": "The passage is eager to read aloud.",
+        "ans": false,
+        "context": "the passage는 읽는 사람이 아니라 read의 대상이다.",
+        "why": "eager에서는 주절의 주어가 읽는 주체로 해석된다. 지시된 목적어 해석으로는 쓸 수 없다.",
+        "source": "Transformational Grammar: A First Course · Tough Movement",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2005_N16",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2005_N16",
+          "relatedExam": {
+            "label": "2005 N16 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2005_N16"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2005_N24-1",
+        "unit": 7,
+        "src": "2005 N24",
+        "cat": "Embedded questions",
+        "text": "Dana wondered whether to attend the meeting.",
+        "ans": true,
+        "context": "회의 참석을 결정하지 못한 경우의 간접의문문이다.",
+        "why": "whether는 to부정사로 시작하는 간접의문문에 쓰일 수 있다.",
+        "source": "Transformational Grammar: A First Course · Complementisers",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2005_N24",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2005_N24",
+          "relatedExam": {
+            "label": "2005 N24 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2005_N24"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2005_N24-2",
+        "unit": 7,
+        "src": "2005 N24",
+        "cat": "Embedded questions",
+        "text": "Dana wondered if to attend the meeting.",
+        "ans": false,
+        "context": "회의 참석을 결정하지 못한 경우의 간접의문문이다.",
+        "why": "if는 시제가 있는 간접의문절을 이끌 수 있지만 여기처럼 to부정사 바로 앞에는 올 수 없다.",
+        "source": "Transformational Grammar: A First Course · Complementisers",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2005_N24",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2005_N24",
+          "relatedExam": {
+            "label": "2005 N24 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2005_N24"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2006_S21-1",
+        "unit": 8,
+        "src": "2006 S21",
+        "cat": "NP complements and adjuncts",
+        "text": "She is a teacher of adults from Canada.",
+        "ans": true,
+        "context": "교육 대상은 성인이고 교사 자신이 캐나다 출신이다.",
+        "why": "of adults가 먼저 teacher와 결합하고 from Canada가 교사에 관한 정보를 덧붙이면 제시한 해석이 성립한다.",
+        "source": "Transformational Grammar: A First Course · The Noun Phrase: Complements and Adjuncts",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2006_S21",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2006_S21",
+          "relatedExam": {
+            "label": "2006 S21 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2006_S21"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2006_S21-2",
+        "unit": 8,
+        "src": "2006 S21",
+        "cat": "NP complements and adjuncts",
+        "text": "She is a teacher from Canada of adults.",
+        "ans": false,
+        "context": "교육 대상은 성인이고 교사 자신이 캐나다 출신이다.",
+        "why": "지정한 해석에서 교사의 출신을 나타내는 adjunct가 teacher와 그 complement인 of adults 사이에 놓인다.",
+        "source": "Transformational Grammar: A First Course · The Noun Phrase: Complements and Adjuncts",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2006_S21",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2006_S21",
+          "relatedExam": {
+            "label": "2006 S21 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2006_S21"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_A05-1",
+        "unit": 9,
+        "src": "2027 A05",
+        "cat": "Coordination and constituents",
+        "text": "They looked for the keys and under the desk.",
+        "ans": true,
+        "context": "call on은 방문하다, call up은 전화를 걸다의 뜻으로 읽는다.",
+        "why": "for the keys와 under the desk가 모두 전치사구여서 함께 연결할 수 있다.",
+        "source": "Transformational Grammar: A First Course · Ch. 2, §2.6, pp. 75–76 (coordination)",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2027_A05",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_A05",
+          "relatedExam": {
+            "label": "2027 A05 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_A05"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_A05-2",
+        "unit": 9,
+        "src": "2027 A05",
+        "cat": "Coordination and constituents",
+        "text": "She called on the director and up the editor.",
+        "ans": false,
+        "context": "call on은 방문하다, call up은 전화를 걸다의 뜻으로 읽는다.",
+        "why": "on the director는 전치사구지만 up은 called와 결합하는 particle이다. up the editor 전체를 같은 종류의 구로 연결할 수 없다.",
+        "source": "Transformational Grammar: A First Course · Ch. 2, §2.6, pp. 75–76 (coordination)",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2027_A05",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_A05",
+          "relatedExam": {
+            "label": "2027 A05 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_A05"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_B03-1",
+        "unit": 8,
+        "src": "2027 B03",
+        "cat": "One-substitution",
+        "text": "I remember the rumor that Ava spread, but not the one that Ben spread.",
+        "ans": true,
+        "context": "one은 앞에 나온 rumor에 대응하고, that절이 무엇을 수식하거나 보충하는지 살핀다.",
+        "why": "spread의 목적어가 비어 있는 relative clause는 adjunct다. 그 절을 남기고 N′를 one으로 바꿀 수 있다.",
+        "source": "Transformational Grammar: A First Course · Ch. 4, Noun Phrases, §§4.4, 4.6, pp. 175–176, 186",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2027_B03",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_B03",
+          "relatedExam": {
+            "label": "2027 B03 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_B03"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_B03-2",
+        "unit": 8,
+        "src": "2027 B03",
+        "cat": "One-substitution",
+        "text": "I remember the rumor that Ava resigned, but not the one that Ben resigned.",
+        "ans": false,
+        "context": "one은 앞에 나온 rumor에 대응하고, that절이 무엇을 수식하거나 보충하는지 살핀다.",
+        "why": "that Ava resigned는 소문의 내용을 주는 complement다. 제시된 분석에서는 이 절만 남기고 head N만 one으로 대체할 수 없다.",
+        "source": "Transformational Grammar: A First Course · Ch. 4, Noun Phrases, §§4.4, 4.6, pp. 175–176, 186",
+        "provenance": {
+          "kind": "exam-derived",
+          "verified": true,
+          "examId": "linguistics_2027_B03",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_B03",
+          "relatedExam": {
+            "label": "2027 B03 · 관련 원문",
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_B03"
+          }
+        },
+        "level": "exam",
         "representative": false
       }
     ]
@@ -27780,6 +28176,98 @@ window.EXAMPLE_OX_BANKS = [
         "data": "2026 A6의 feature table 체계입니다. [θ,s,l]: [+coronal,+anterior]; [ʃ,tʃ,dʒ,r]: [+coronal,−anterior]; [p,f,v,k]: [−coronal]. 아래 판단은 원문에 제시된 Modern British English 자료 범위에 한정합니다. 원문 대조: sue [sjuː] ~ [suː]; few [fjuː]이며 /j/ 없는 [fuː]는 이 자료의 few 발음이 아닙니다.",
         "context": "제시된 자료와 명시된 환경만으로 판단합니다. 자료에 없는 환경이나 방언을 추가로 가정하지 않습니다.",
         "level": "essence",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_A08-2",
+        "unit": 3,
+        "src": "2027 A08",
+        "cat": "Diphthong raising",
+        "data": "micrometer  [ˌmaɪˈkɹɑmɪɾəɹ]",
+        "text": "In micrometer, secondary stress on the first syllable is sufficient for /aɪ/ to raise before /k/.",
+        "ans": false,
+        "why": "첫 음절의 [ˌ]는 secondary stress이고 primary stress는 그다음 음절에 있다. /k/가 뒤따르지만 첫 diphthong은 [aɪ]로 남는다.",
+        "source": "Applied English Phonology (3rd ed.) · Ch. 2, p. 41; Ch. 3, p. 62",
+        "provenance": {
+          "kind": "exam-derived",
+          "examId": "linguistics_2027_A08",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_A08",
+          "verified": true,
+          "relatedExam": {
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_A08",
+            "label": "2027 A08 · 관련 원문"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_A08-4",
+        "unit": 3,
+        "src": "2027 A08",
+        "cat": "Diphthong raising",
+        "data": "microphone  [ˈmʌɪkɹəˌfoʊn]",
+        "text": "In microphone the syllable containing the raised diphthong also bears primary stress.",
+        "ans": true,
+        "why": "첫 음절 앞의 [ˈ]가 primary stress를 표시한다. 그 음절의 diphthong이 [ʌɪ]이고 바로 뒤 자음도 voiceless /k/다.",
+        "source": "Applied English Phonology (3rd ed.) · Ch. 2, p. 41; Ch. 3, p. 62",
+        "provenance": {
+          "kind": "exam-derived",
+          "examId": "linguistics_2027_A08",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_A08",
+          "verified": true,
+          "relatedExam": {
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_A08",
+            "label": "2027 A08 · 관련 원문"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_B08-1",
+        "unit": 2,
+        "src": "2027 B08",
+        "cat": "Rule ordering",
+        "data": "‘bottom’ to be pronounced as [bɑɾm̩]",
+        "text": "Applying schwa absorption first in bottom preserves the environment for flapping.",
+        "ans": false,
+        "why": "먼저 schwa가 사라지면 /t/ 바로 뒤에는 모음 대신 syllabic [m̩]이 온다. flapping이 적용되지 않아 역순의 결과는 [ˈbɑtm̩]이다.",
+        "source": "Applied English Phonology (3rd ed.) · Ch. 3, pp. 62–63 (flapping), p. 70 (syllabic nasals)",
+        "provenance": {
+          "kind": "exam-derived",
+          "examId": "linguistics_2027_B08",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_B08",
+          "verified": true,
+          "relatedExam": {
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_B08",
+            "label": "2027 B08 · 관련 원문"
+          }
+        },
+        "level": "exam",
+        "representative": false
+      },
+      {
+        "id": "EX-2027_B08-4",
+        "unit": 2,
+        "src": "2027 B08",
+        "cat": "Rule ordering",
+        "data": "‘bottom’ to be pronounced as [bɑɾm̩]",
+        "text": "Flapping can apply while schwa still follows the stop in bottom.",
+        "ans": true,
+        "why": "/ˈbɑtəm/에서 /t/는 primary stress를 받는 /ɑ/와 강세가 없는 [ə] 사이에 있다. 이때 flapping을 적용하면 [ɾ]가 생긴다.",
+        "source": "Applied English Phonology (3rd ed.) · Ch. 3, pp. 62–63 (flapping), p. 70 (syllabic nasals)",
+        "provenance": {
+          "kind": "exam-derived",
+          "examId": "linguistics_2027_B08",
+          "examUrl": "https://etwiki.net/index.html?id=linguistics_2027_B08",
+          "verified": true,
+          "relatedExam": {
+            "url": "https://etwiki.net/index.html?id=linguistics_2027_B08",
+            "label": "2027 B08 · 관련 원문"
+          }
+        },
+        "level": "exam",
         "representative": false
       }
     ]
