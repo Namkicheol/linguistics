@@ -5,9 +5,9 @@ const {webkit} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 
 const home = pathToFileURL(path.resolve(__dirname, '../index.html')).href;
 const books = {
-  tg: ['The Teacher’s Grammar of English', 'tg', 'school-grammar.html'],
-  tf: ['Transformational Grammar', 'transform-new', 'transformational-grammar/index.html#chapters'],
-  aep: ['Applied English Phonology', 'aep-new', 'phonetics-phonology/phonetics.html'],
+  tg: ['The Teacher’s Grammar of English', 'school', '#cowan'],
+  tf: ['Transformational Grammar', 'transform', '#radford'],
+  aep: ['Applied English Phonology', 'aep', '#yavas'],
 };
 
 (async () => {
@@ -29,15 +29,14 @@ const books = {
     for (const [book, [, bank, concept]] of Object.entries(books)) {
       await page.goto(home + '#book-' + book);
       const card = page.locator('#book-' + book);
-      const link = card.getByRole('link', {name: '개념 정리'});
+      const link = card.getByRole('link', {name: '기출 포커스'});
       assert.ok((await link.getAttribute('href')).endsWith(concept), book + ' concept destination');
       const box = await link.boundingBox();
       assert.ok(box.y >= 44 && box.y + box.height <= 768, book + ' deep link reveals concept and OX controls');
-      await card.getByRole('link', {name: '개념·자료 OX'}).click();
+      await card.getByRole('link', {name: '기출 OX'}).click();
       await page.locator('#question .question-card').waitFor();
       assert.equal(new URL(page.url()).searchParams.get('bank'), bank);
-      const bookConcept = page.getByRole('link', {name: '이 원서의 개념 정리'});
-      assert.ok((await bookConcept.getAttribute('href')).endsWith(concept), book + ' quiz links to active concepts');
+      assert.equal(new URL(page.url()).searchParams.get('level'), 'exam');
       await page.getByRole('link', {name: '원서 목록'}).click();
       assert.equal(new URL(page.url()).hash, '#book-' + book);
     }

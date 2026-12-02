@@ -19,9 +19,9 @@ for (const chapterLink of chapterLinks) {
 }
 assert.equal(tree.all(practice, node => node.tag === 'article').length, 4);
 const bookRoutes = {
-  tg: ['./school-grammar.html', 'tg'],
-  tf: ['https://namkicheol.github.io/transformational-grammar/index.html#chapters', 'transform-new'],
-  aep: ['https://namkicheol.github.io/phonetics-phonology/phonetics.html', 'aep-new'],
+  tg: ['https://etwiki.net/exam-focus.html?book=cowan#cowan', 'school'],
+  tf: ['https://etwiki.net/exam-focus.html?book=radford#radford', 'transform'],
+  aep: ['https://etwiki.net/exam-focus.html?book=yavas#yavas', 'aep'],
 };
 for (const [book, [concept, bank]] of Object.entries(bookRoutes)) {
   const directLinks = tree.all(byId('book-' + book), node => node.tag === 'nav')[0].children;
@@ -29,6 +29,9 @@ for (const [book, [concept, bank]] of Object.entries(bookRoutes)) {
   const quiz = new URL(directLinks[1].attrs.href.replaceAll('&amp;', '&'), 'https://namkicheol.github.io/linguistics/');
   assert.equal(quiz.pathname, '/linguistics/book-ox-cards/concepts/example-ox.html');
   assert.equal(quiz.searchParams.get('bank'), bank);
+  assert.equal(quiz.searchParams.get('level'), 'exam');
+  const extra = tree.all(byId('book-' + book), node => node.tag === 'details')[0];
+  assert(extra && tree.all(extra, node => node.tag === 'a').length >= 2, book + ' keeps comprehensive materials');
 }
 for (const [retired, concept] of Object.entries({
   'aep-data-notes.html': '../phonetics-phonology/phonetics.html',
